@@ -1,0 +1,43 @@
+[    13s] breast_cancer seed 0 Neural Network (MLP)
+[    17s] breast_cancer seed 0 Random Forest
+[    18s] breast_cancer seed 0 Gradient Boosting
+[    18s] breast_cancer seed 0 Logistic Regression
+[    74s] breast_cancer seed 1 Neural Network (MLP)
+[    78s] breast_cancer seed 1 Random Forest
+[   106s] breast_cancer seed 1 Gradient Boosting
+[   107s] breast_cancer seed 1 Logistic Regression
+[   121s] breast_cancer seed 2 Neural Network (MLP)
+[   126s] breast_cancer seed 2 Random Forest
+[   128s] breast_cancer seed 2 Gradient Boosting
+[   128s] breast_cancer seed 2 Logistic Regression
+[   183s] digits        seed 0 Neural Network (MLP)
+[   189s] digits        seed 0 Random Forest
+[   200s] digits        seed 0 Gradient Boosting
+[   200s] digits        seed 0 Logistic Regression
+[   251s] digits        seed 1 Neural Network (MLP)
+[   255s] digits        seed 1 Random Forest
+[   264s] digits        seed 1 Gradient Boosting
+[   265s] digits        seed 1 Logistic Regression
+[   311s] digits        seed 2 Neural Network (MLP)
+[   316s] digits        seed 2 Random Forest
+[   324s] digits        seed 2 Gradient Boosting
+[   325s] digits        seed 2 Logistic Regression
+[   398s] synthetic     seed 0 Neural Network (MLP)
+[   404s] synthetic     seed 0 Random Forest
+[   409s] synthetic     seed 0 Gradient Boosting
+[   409s] synthetic     seed 0 Logistic Regression
+[   476s] synthetic     seed 1 Neural Network (MLP)
+[   481s] synthetic     seed 1 Random Forest
+[   485s] synthetic     seed 1 Gradient Boosting
+[   485s] synthetic     seed 1 Logistic Regression
+[   552s] synthetic     seed 2 Neural Network (MLP)
+[   558s] synthetic     seed 2 Random Forest
+[   562s] synthetic     seed 2 Gradient Boosting
+[   562s] synthetic     seed 2 Logistic Regression
+defense               No defense  Regularization  Confidence rounding  Top-1 label only  Output noise
+model                                                                                                
+Gradient Boosting          0.706           0.567                0.581             0.550         0.567
+Logistic Regression        0.541           0.525                0.536             0.522         0.535
+Neural Network (MLP)       0.679           0.544                0.567             0.542         0.559
+Random Forest              0.782           0.580                0.753             0.539         0.662
+done in 563s

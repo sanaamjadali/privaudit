@@ -1,0 +1,61 @@
+dataset,model,defense,test_acc_mean,test_acc_std,generalization_gap_mean,generalization_gap_std,best_auc_mean,best_auc_std,best_tpr@1%fpr_mean,best_tpr@1%fpr_std
+breast_cancer,Neural Network (MLP),No defense,0.977,0.015,0.023,0.015,0.562,0.032,0.029,0.002
+breast_cancer,Neural Network (MLP),Regularization,0.899,0.035,0.023,0.039,0.533,0.021,0.015,0.006
+breast_cancer,Neural Network (MLP),Confidence rounding,0.977,0.015,0.023,0.015,0.522,0.01,0.01,0.0
+breast_cancer,Neural Network (MLP),Top-1 label only,0.977,0.015,0.023,0.015,0.512,0.007,0.01,0.0
+breast_cancer,Neural Network (MLP),Output noise,0.977,0.015,0.023,0.015,0.542,0.049,0.026,0.011
+breast_cancer,Random Forest,No defense,0.948,0.028,0.052,0.028,0.622,0.031,0.017,0.003
+breast_cancer,Random Forest,Regularization,0.925,0.028,0.052,0.028,0.555,0.033,0.029,0.02
+breast_cancer,Random Forest,Confidence rounding,0.948,0.028,0.052,0.028,0.572,0.022,0.012,0.001
+breast_cancer,Random Forest,Top-1 label only,0.948,0.028,0.052,0.028,0.526,0.014,0.011,0.0
+breast_cancer,Random Forest,Output noise,0.948,0.028,0.052,0.028,0.572,0.012,0.043,0.011
+breast_cancer,Gradient Boosting,No defense,0.93,0.012,0.07,0.012,0.59,0.031,0.014,0.01
+breast_cancer,Gradient Boosting,Regularization,0.92,0.011,0.07,0.014,0.553,0.016,0.014,0.004
+breast_cancer,Gradient Boosting,Confidence rounding,0.93,0.012,0.07,0.012,0.545,0.007,0.011,0.0
+breast_cancer,Gradient Boosting,Top-1 label only,0.93,0.012,0.07,0.012,0.535,0.006,0.011,0.0
+breast_cancer,Gradient Boosting,Output noise,0.93,0.012,0.07,0.012,0.558,0.036,0.038,0.011
+breast_cancer,Logistic Regression,No defense,0.965,0.007,0.035,0.007,0.525,0.007,0.022,0.02
+breast_cancer,Logistic Regression,Regularization,0.955,0.011,0.009,0.008,0.526,0.01,0.019,0.014
+breast_cancer,Logistic Regression,Confidence rounding,0.965,0.007,0.035,0.007,0.531,0.005,0.011,0.0
+breast_cancer,Logistic Regression,Top-1 label only,0.965,0.007,0.035,0.007,0.518,0.004,0.01,0.0
+breast_cancer,Logistic Regression,Output noise,0.965,0.007,0.035,0.007,0.546,0.04,0.038,0.011
+digits,Neural Network (MLP),No defense,0.959,0.012,0.041,0.012,0.682,0.016,0.038,0.015
+digits,Neural Network (MLP),Regularization,0.909,0.032,0.055,0.017,0.55,0.01,0.018,0.003
+digits,Neural Network (MLP),Confidence rounding,0.959,0.012,0.041,0.012,0.551,0.004,0.012,0.0
+digits,Neural Network (MLP),Top-1 label only,0.959,0.012,0.041,0.012,0.52,0.006,0.01,0.0
+digits,Neural Network (MLP),Output noise,0.959,0.012,0.041,0.012,0.525,0.007,0.012,0.003
+digits,Random Forest,No defense,0.953,0.006,0.047,0.006,0.826,0.009,0.075,0.049
+digits,Random Forest,Regularization,0.911,0.002,0.051,0.002,0.588,0.013,0.021,0.014
+digits,Random Forest,Confidence rounding,0.953,0.006,0.047,0.006,0.817,0.015,0.052,0.022
+digits,Random Forest,Top-1 label only,0.953,0.006,0.047,0.006,0.523,0.003,0.01,0.0
+digits,Random Forest,Output noise,0.953,0.006,0.047,0.006,0.671,0.01,0.025,0.005
+digits,Gradient Boosting,No defense,0.893,0.01,0.107,0.01,0.718,0.015,0.019,0.006
+digits,Gradient Boosting,Regularization,0.89,0.007,0.104,0.008,0.609,0.007,0.024,0.015
+digits,Gradient Boosting,Confidence rounding,0.893,0.01,0.107,0.01,0.599,0.012,0.013,0.001
+digits,Gradient Boosting,Top-1 label only,0.893,0.01,0.107,0.01,0.553,0.005,0.011,0.0
+digits,Gradient Boosting,Output noise,0.893,0.01,0.107,0.01,0.563,0.0,0.015,0.009
+digits,Logistic Regression,No defense,0.938,0.011,0.062,0.011,0.578,0.021,0.016,0.006
+digits,Logistic Regression,Regularization,0.938,0.008,0.045,0.015,0.537,0.013,0.013,0.003
+digits,Logistic Regression,Confidence rounding,0.938,0.011,0.062,0.011,0.562,0.008,0.012,0.0
+digits,Logistic Regression,Top-1 label only,0.938,0.011,0.062,0.011,0.531,0.006,0.011,0.0
+digits,Logistic Regression,Output noise,0.938,0.011,0.062,0.011,0.537,0.005,0.022,0.008
+synthetic,Neural Network (MLP),No defense,0.81,0.003,0.19,0.003,0.793,0.015,0.061,0.012
+synthetic,Neural Network (MLP),Regularization,0.815,0.009,0.06,0.017,0.55,0.011,0.011,0.008
+synthetic,Neural Network (MLP),Confidence rounding,0.81,0.003,0.19,0.003,0.628,0.006,0.013,0.0
+synthetic,Neural Network (MLP),Top-1 label only,0.81,0.003,0.19,0.003,0.595,0.002,0.012,0.0
+synthetic,Neural Network (MLP),Output noise,0.81,0.003,0.19,0.003,0.611,0.006,0.024,0.007
+synthetic,Random Forest,No defense,0.862,0.019,0.138,0.019,0.897,0.018,0.338,0.077
+synthetic,Random Forest,Regularization,0.838,0.025,0.083,0.025,0.597,0.008,0.035,0.002
+synthetic,Random Forest,Confidence rounding,0.862,0.019,0.138,0.019,0.869,0.014,0.19,0.01
+synthetic,Random Forest,Top-1 label only,0.862,0.019,0.138,0.019,0.569,0.009,0.012,0.0
+synthetic,Random Forest,Output noise,0.862,0.019,0.138,0.019,0.742,0.01,0.039,0.005
+synthetic,Gradient Boosting,No defense,0.876,0.015,0.124,0.015,0.809,0.007,0.023,0.004
+synthetic,Gradient Boosting,Regularization,0.848,0.009,0.055,0.014,0.539,0.006,0.013,0.003
+synthetic,Gradient Boosting,Confidence rounding,0.876,0.015,0.124,0.015,0.598,0.01,0.012,0.0
+synthetic,Gradient Boosting,Top-1 label only,0.876,0.015,0.124,0.015,0.562,0.007,0.011,0.0
+synthetic,Gradient Boosting,Output noise,0.876,0.015,0.124,0.015,0.58,0.009,0.022,0.006
+synthetic,Logistic Regression,No defense,0.801,0.017,0.036,0.024,0.518,0.008,0.011,0.007
+synthetic,Logistic Regression,Regularization,0.807,0.019,0.031,0.028,0.511,0.02,0.014,0.006
+synthetic,Logistic Regression,Confidence rounding,0.801,0.017,0.036,0.024,0.515,0.015,0.011,0.001
+synthetic,Logistic Regression,Top-1 label only,0.801,0.017,0.036,0.024,0.518,0.012,0.01,0.0
+synthetic,Logistic Regression,Output noise,0.801,0.017,0.036,0.024,0.524,0.017,0.018,0.002
